@@ -219,7 +219,7 @@ export default function Toolkit() {
 
             <Link
               className="snap-center snap-always bg-white rounded-[2rem] p-6 lg:p-8 shadow-[0_4px_30px_rgba(0,0,0,0.03)] border border-gray-100 flex flex-col"
-              href="/projects?userId="
+              href=""
               onMouseEnter={() => setCard2Hovered(true)}
               onMouseLeave={() => setCard2Hovered(false)}
             >
@@ -280,7 +280,7 @@ export default function Toolkit() {
 
             <Link
               className="snap-center snap-always bg-white rounded-[2rem] p-6 lg:p-8 shadow-[0_4px_30px_rgba(0,0,0,0.03)] border border-gray-100 flex flex-col"
-              href="/projects?userId=null"
+              href=""
               onMouseEnter={() => setCard3Hovered(true)}
               onMouseLeave={() => setCard3Hovered(false)}
             >

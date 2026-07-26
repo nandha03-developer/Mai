@@ -76,7 +76,7 @@ export default function Projects() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-8 py-2 bg-[#1F5CAC] hover:bg-[#184888] text-white shadow-md font-medium text-[14px] cursor-pointer rounded-full inline-block transition-colors duration-200"
-                href="/projects"
+                href=""
               >
                 Explore Projects
               </a>
