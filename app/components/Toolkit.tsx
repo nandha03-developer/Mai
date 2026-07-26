@@ -133,7 +133,7 @@ export default function Toolkit() {
             </h2>
             <span className="text-base md:text-lg text-gray-500 max-w-3xl mx-auto block">
               Everything You Need to{" "}
-              <Link href="/trader-list" className="text-[#1F5CAC]">
+              <Link href="" className="text-[#1F5CAC]">
                 Hire the Right Tradesperson
               </Link>
             </span>

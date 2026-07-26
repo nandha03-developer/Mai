@@ -148,7 +148,7 @@ export default function Services() {
         </h2>
         <span className="text-sm md:text-base text-gray-500 max-w-3xl mx-auto block">
           From a dripping tap to a full loft conversion find the right{" "}
-          <a href="/trader-list" className="text-[#1F5CAC] hover:underline" target="_blank" rel="noopener noreferrer">
+          <a href="" className="text-[#1F5CAC] hover:underline" target="_blank" rel="noopener noreferrer">
             verified tradesperson
           </a>{" "}
           for any job.
