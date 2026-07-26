@@ -59,7 +59,7 @@ export default function Footer() {
             <a
               target="_self"
               className="group inline-flex items-center justify-center gap-2 bg-[#1F5CAC] hover:bg-[#164a8a] text-white font-semibold px-7 py-3.5 rounded-full transition-all duration-300 text-sm shadow-[0_0_25px_rgba(31,92,172,0.4)] hover:shadow-[0_0_35px_rgba(31,92,172,0.65)] hover:-translate-y-0.5 active:translate-y-0"
-              href="/post-a-project"
+              href=""
             >
               Post a Project
               <svg

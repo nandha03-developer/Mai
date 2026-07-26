@@ -146,19 +146,19 @@ export default function Header() {
                 >
                   <div className="flex flex-col gap-1 py-1">
                     <Link
-                      href="/signin/project-owner"
+                      href=""
                       className="px-4 py-3 rounded-xl text-white/90 text-[14px] hover:bg-white/10 hover:text-white transition-all flex items-center justify-between font-semibold"
                     >
                       <span>Project Owner</span>
                     </Link>
                     <Link
-                      href="/signin/trader"
+                      href=""
                       className="px-4 py-3 rounded-xl text-white/90 text-[14px] hover:bg-white/10 hover:text-white transition-all flex items-center justify-between font-semibold"
                     >
                       <span>Trader</span>
                     </Link>
                     <Link
-                      href="/signin/intern"
+                      href=""
                       className="px-4 py-3 rounded-xl text-white/90 text-[14px] hover:bg-white/10 hover:text-white transition-all flex items-center justify-between font-semibold"
                     >
                       <span>Intern</span>
@@ -272,19 +272,19 @@ export default function Header() {
                 >
                   <div className="flex flex-col gap-1 py-1">
                     <Link
-                      href="/how-it-works/project-owner"
+                      href=""
                       className="px-4 py-3 rounded-xl text-white/90 text-[14px] hover:bg-white/10 hover:text-white transition-all flex items-center justify-between"
                     >
                       <span>Project Owner</span>
                     </Link>
                     <Link
-                      href="/how-it-works/trader"
+                      href=""
                       className="px-4 py-3 rounded-xl text-white/90 text-[14px] hover:bg-white/10 hover:text-white transition-all flex items-center justify-between"
                     >
                       <span>Trader</span>
                     </Link>
                     <Link
-                      href="/how-it-works/intern"
+                      href=""
                       className="px-4 py-3 rounded-xl text-white/90 text-[14px] hover:bg-white/10 hover:text-white transition-all flex items-center justify-between"
                     >
                       <span>Intern</span>
@@ -295,21 +295,21 @@ export default function Header() {
             </AnimatePresence>
           </div>
           <div className="relative">
-            <Link href="/projects">
+            <Link href="">
               <span className="flex items-center gap-1.5 px-3 py-1 rounded-md cursor-pointer text-[12px] xl:text-[14px] tracking-wide transition-all font-medium text-white/85 hover:text-white hover:bg-[#3e4856]/90 hover:shadow-sm border border-transparent hover:border-white/20" style={{ textShadow: "rgba(0, 0, 0, 0.8) 0px 1px 4px" }}>
                 Projects
               </span>
             </Link>
           </div>
           <div className="relative">
-            <Link href="/blogs">
+            <Link href="">
               <span className="flex items-center gap-1.5 px-3 py-1 rounded-md cursor-pointer text-[12px] xl:text-[14px] tracking-wide transition-all font-medium text-white/85 hover:text-white hover:bg-[#3e4856]/90 hover:shadow-sm border border-transparent hover:border-white/20" style={{ textShadow: "rgba(0, 0, 0, 0.8) 0px 1px 4px" }}>
                 Blogs
               </span>
             </Link>
           </div>
           <div className="relative">
-            <Link href="/community">
+            <Link href="">
               <span className="flex items-center gap-1.5 px-3 py-1 rounded-md cursor-pointer text-[12px] xl:text-[14px] tracking-wide transition-all font-medium text-white/85 hover:text-white hover:bg-[#3e4856]/90 hover:shadow-sm border border-transparent hover:border-white/20" style={{ textShadow: "rgba(0, 0, 0, 0.8) 0px 1px 4px" }}>
                 Ask Community
               </span>
@@ -318,7 +318,7 @@ export default function Header() {
         </div>
         <div className="flex items-center gap-2">
           <div className="flex items-center gap-2">
-            <Link target="_self" className="flex items-end gap-1.5 px-3 rounded-full text-white text-[11px] xl:text-[14px] font-medium uppercase tracking-wider cursor-pointer" href="/post-a-project">
+            <Link target="_self" className="flex items-end gap-1.5 px-3 rounded-full text-white text-[11px] xl:text-[14px] font-medium uppercase tracking-wider cursor-pointer" href="">
               <svg width="20" height="20" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" className="flex-shrink-0">
                 <path opacity="0.4" d="M17.5405 2.16663H8.46214C4.5188 2.16663 2.16797 4.51746 2.16797 8.46079V17.5283C2.16797 21.4825 4.5188 23.8333 8.46214 23.8333H17.5296C21.473 23.8333 23.8238 21.4825 23.8238 17.5391V8.46079C23.8346 4.51746 21.4838 2.16663 17.5405 2.16663Z" fill="white"></path>
                 <path d="M17.3346 12.1875H13.8138V8.66663C13.8138 8.22246 13.4455 7.85413 13.0013 7.85413C12.5571 7.85413 12.1888 8.22246 12.1888 8.66663V12.1875H8.66797C8.2238 12.1875 7.85547 12.5558 7.85547 13C7.85547 13.4441 8.2238 13.8125 8.66797 13.8125H12.1888V17.3333C12.1888 17.7775 12.5571 18.1458 13.0013 18.1458C13.4455 18.1458 13.8138 17.7775 13.8138 17.3333V13.8125H17.3346C17.7788 13.8125 18.1471 13.4441 18.1471 13C18.1471 12.5558 17.7788 12.1875 17.3346 12.1875Z" fill="white"></path>
@@ -434,7 +434,7 @@ export default function Header() {
                   </h3>
                   <div className="flex flex-col gap-2.5">
                     <Link
-                      href="/post-a-project"
+                      href=""
                       onClick={() => setMobileMenuOpen(false)}
                       className="w-full flex items-center gap-3 px-4 py-3 rounded-[12px] text-white font-semibold text-[15px] transition-transform active:scale-[0.99]"
                       style={{ background: "linear-gradient(90deg, #1369A1 0%, #1A8BC9 100%)" }}
@@ -447,7 +447,7 @@ export default function Header() {
                     </Link>
 
                     <Link
-                      href="/projects"
+                      href=""
                       onClick={() => setMobileMenuOpen(false)}
                       className="w-full flex items-center gap-3 px-4 py-3 rounded-[12px] text-white font-semibold text-[15px] transition-transform active:scale-[0.99]"
                       style={{ background: "linear-gradient(90deg, #1369A1 0%, #1A8BC9 100%)" }}
@@ -460,7 +460,7 @@ export default function Header() {
                     </Link>
 
                     <Link
-                      href="/projects"
+                      href=""
                       onClick={() => setMobileMenuOpen(false)}
                       className="w-full flex items-center gap-3 px-4 py-3 rounded-[12px] text-white font-semibold text-[15px] transition-transform active:scale-[0.99]"
                       style={{ background: "linear-gradient(90deg, #1369A1 0%, #1A8BC9 100%)" }}
@@ -519,7 +519,7 @@ export default function Header() {
                     </Link>
 
                     <Link
-                      href="/blogs"
+                      href=""
                       onClick={() => setMobileMenuOpen(false)}
                       className="flex items-center gap-3.5 px-2 py-2.5 text-[#0F2942] font-semibold text-[15px] hover:text-[#1369A1] transition-colors"
                     >
@@ -552,7 +552,7 @@ export default function Header() {
                     </div>
 
                     <Link
-                      href="/community"
+                      href=""
                       onClick={() => setMobileMenuOpen(false)}
                       className="flex items-center gap-3.5 px-2 py-2.5 text-[#0F2942] font-semibold text-[15px] hover:text-[#1369A1] transition-colors"
                     >

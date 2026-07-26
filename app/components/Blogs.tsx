@@ -10,42 +10,42 @@ const BLOGS_DATA = [
   {
     col: 1,
     heightClass: "h-54 md:h-[216px]",
-    href: "/blogs/window-sill-replacement",
+    href: "",
     title: "Window Sill Replacement: Costs, Mistakes & Best Options in the UK",
     img: "https://dropinblog.net/34255440/files/featured/window-sill-replacement.jpg",
   },
   {
     col: 1,
     heightClass: "h-68 md:h-[272px]",
-    href: "/blogs/stone-sill-care",
+    href: "",
     title: "Stone Sill Care to Keep Window Sills Strong and Stylish",
     img: "https://dropinblog.net/34255440/files/featured/stone-sill-care.jpg",
   },
   {
     col: 2,
     heightClass: "h-68 md:h-[272px]",
-    href: "/blogs/window-sill-installation-errors",
+    href: "",
     title: "How to Detect and Fix Window Sill Installation Errors?",
     img: "https://dropinblog.net/34255440/files/featured/window-sill-installation-errors.jpg",
   },
   {
     col: 2,
     heightClass: "h-54 md:h-[216px]",
-    href: "/blogs/window-sill-decor",
+    href: "",
     title: "Simple & Best Window Sill Decor Ideas for You",
     img: "https://dropinblog.net/34255440/files/featured/window-sill-decor.jpg",
   },
   {
     col: 3,
     heightClass: "h-54 md:h-[216px]",
-    href: "/blogs/how-to-become-a-plumber",
+    href: "",
     title: "How to Become a Plumber in the UK? Latest Guide",
     img: "https://dropinblog.net/34255440/files/featured/how-to-become-a-plumber.jpg",
   },
   {
     col: 3,
     heightClass: "h-68 md:h-[272px]",
-    href: "/blogs/dishwasher-installation-cost",
+    href: "",
     title: "Why Do Some Pay a Lower Dishwasher Installation Cost Than Others?",
     img: "https://dropinblog.net/34255440/files/featured/dishwasher-installation-cost.jpg",
   },
@@ -268,7 +268,7 @@ export default function Blogs() {
             target="_blank"
             rel="noopener noreferrer"
             className="text-white bg-[#1F5CAC] hover:bg-[#184888] shadow-md font-medium px-6 py-2.5 text-[14px] rounded-full transition-colors duration-200"
-            href="/blogs"
+            href=""
           >
             View All Blogs
           </a>
