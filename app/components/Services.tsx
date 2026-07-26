@@ -123,7 +123,7 @@ const SERVICES_DATA = [
   {
     title: "Monuments",
     href: "/services/monuments",
-    image: "https://d2iyhd3v3rvz2k.cloudfront.net/category/images/177051885814-WhatsApp_Image_2026-04-24_at_18.30.24.jpeg",
+    image: "https://d2iyhd3v3rvz2k.cloudfront.net/category/images/1758018043377-Image-min.png",
   },
   {
     title: "Internal Wall Insulation",
