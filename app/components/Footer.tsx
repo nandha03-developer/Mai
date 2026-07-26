@@ -1,15 +1,19 @@
 "use client";
-import React from "react";
 import Image from "next/image";
 import InteractiveFooterGrid from "./InteractiveFooterGrid";
 
 export default function Footer() {
   return (
     <footer className="relative w-full overflow-hidden bg-[#020D18] text-white font-[var(--font-montserrat)]">
-      {/* Interactive Mouse-Tracking Futuristic Grid & Background */}
+      
+      
+     {/* ----------Interactive Mouse-Tracking Futuristic Grid & Background-------------- */}
+      
       <InteractiveFooterGrid />
 
-      {/* Ambient Glow Orbs */}
+
+      {/* ------------------Ambient Glow Orbs----------------- */}
+
       <div
         className="pointer-events-none absolute -top-32 left-1/4 w-[500px] h-[500px] rounded-full opacity-30"
         style={{
@@ -27,7 +31,9 @@ export default function Footer() {
         }}
       />
 
-      {/* Top CTA Banner Section */}
+
+      {/* ------------------Top CTA Banner Section------------------------ */}
+
       <div className="relative z-10 border-b border-white/[0.07] px-5 sm:px-10 xl:px-24 py-8 md:py-14">
         <div className="max-w-[1400px] mx-auto flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8 lg:gap-12">
           <div className="max-w-2xl">
@@ -85,10 +91,15 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Main Navigation & Info Columns */}
+     
+      {/* -------------------Main Navigation & Info Columns----------------------- */}
+
       <div className="relative z-10 px-5 sm:px-10 xl:px-24 py-8 md:py-14">
         <div className="max-w-[1400px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-10 xl:gap-12">
-          {/* Logo & Platform Info */}
+          
+          
+          {/* ---------------Logo & Platform Info------------------ */}
+
           <div className="col-span-2 md:col-span-1 space-y-4 pr-0 md:pr-2">
             <Image
               alt="MAI Logo"
@@ -102,7 +113,9 @@ export default function Footer() {
               A premier platform connecting homeowners with certified, skilled Traders across the UK.
             </p>
 
-            {/* Social Links */}
+
+            {/* -----------------Social Links-------------------- */}
+
             <div className="flex gap-2.5 flex-wrap pt-2">
               <a
                 target="_blank"
@@ -241,7 +254,9 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Company Links */}
+
+          {/* ---------------Company Links----------------- */}
+
           <div>
             <p className="text-[16px] font-bold uppercase tracking-[0.2em] text-white/35 mb-4">
               Company
@@ -290,7 +305,9 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Platform Links */}
+          
+          {/* --------------------Platform Links----------------------- */}
+
           <div>
             <p className="text-[16px] font-bold uppercase tracking-[0.2em] text-white/35 mb-4">
               Platform
@@ -339,7 +356,9 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact Details */}
+
+          {/* -----------------Contact Details--------------------- */}
+
           <div className="col-span-2 md:col-span-1">
             <p className="text-[16px] font-bold uppercase tracking-[0.2em] text-white/35 mb-4">
               Contact
@@ -421,7 +440,9 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* GDPR Badge Section */}
+
+      {/* ------------------GDPR Badge Section--------------------- */}
+
       <div className="relative z-10 px-5 sm:px-10 xl:px-24 my-2">
         <div className="max-w-[1400px] mx-auto">
           <Image
@@ -435,7 +456,9 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Bottom Legal Copyright Bar */}
+
+      {/* --------------------Bottom Legal Copyright Bar----------------- */}
+
       <div className="relative z-10 border-t border-white/[0.06] px-5 sm:px-10 xl:px-24 py-5 mt-4">
         <div className="max-w-[1400px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
           <span className="text-[12px] text-white/40 text-center sm:text-left leading-relaxed">

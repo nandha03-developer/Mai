@@ -3,6 +3,9 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 
+
+          //----------------------------Blogs Data------------------- 
+
 const BLOGS_DATA = [
   {
     col: 1,
@@ -54,7 +57,10 @@ export default function Blogs() {
   return (
     <section className="relative px-3 sm:px-10 xl:px-24 w-full bg-[#F2F6FB] font-[var(--font-montserrat)] py-12">
       <div className="flex flex-col items-center h-full max-w-[1400px] mx-auto overflow-hidden">
-        {/* Header Section (Animates heading and subcontent from the Left) */}
+        
+        
+        {/* ------------------------Header Section---------------------- */}
+
         <motion.div
           initial={{ opacity: 0, x: -70 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -75,7 +81,9 @@ export default function Blogs() {
           </div>
         </motion.div>
 
-        {/* Blog Grid Content */}
+
+        {/* ------------------Blog Grid Content-------------------- */}
+
         <div className="w-full h-full relative">
           {/* Desktop 3-Column Staggered Masonry Grid */}
           <div className="hidden md:flex w-full h-full space-x-5 px-4 md:px-0">
@@ -114,7 +122,9 @@ export default function Blogs() {
               ))}
             </div>
 
-            {/* Column 2 (Animates from Center / Bottom) */}
+
+        {/* -----------------Column 2------------------ */}
+
             <div className="flex flex-col w-1/3 space-y-5 h-full">
               {BLOGS_DATA.filter((b) => b.col === 2).map((blog, idx) => (
                 <motion.div
@@ -149,7 +159,9 @@ export default function Blogs() {
               ))}
             </div>
 
-            {/* Column 3 (Animates from Right) */}
+
+           {/* --------------------Column 3------------------------ */}
+
             <div className="flex flex-col w-1/3 space-y-5 h-full">
               {BLOGS_DATA.filter((b) => b.col === 3).map((blog, idx) => (
                 <motion.div
@@ -185,7 +197,9 @@ export default function Blogs() {
             </div>
           </div>
 
-          {/* Mobile Horizontal Snap Slider */}
+
+          {/* ---------------Mobile Horizontal Snap Slider----------------- */}
+
           <div className="flex md:hidden w-full overflow-x-auto overflow-y-hidden snap-x snap-mandatory snap-always py-4 px-0 hide-scrollbar gap-5">
             {BLOGS_DATA.map((blog, idx) => (
               <motion.div
@@ -220,7 +234,9 @@ export default function Blogs() {
             ))}
           </div>
 
-          {/* Mobile Dots Indicator */}
+
+          {/* -------------Mobile Dots Indicator----------------- */}
+
           <div className="flex md:hidden justify-center items-center gap-2 mt-5">
             {BLOGS_DATA.map((_, i) => (
               <button
@@ -238,7 +254,9 @@ export default function Blogs() {
           </div>
         </div>
 
-        {/* View All Blogs CTA */}
+
+        {/* --------------------View All Blogs CTA------------------- */}
+
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

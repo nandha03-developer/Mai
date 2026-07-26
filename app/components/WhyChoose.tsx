@@ -1,7 +1,7 @@
 "use client";
 import React, { useState, useEffect, useCallback } from "react";
 import Image from "next/image";
-import { motion, AnimatePresence, useMotionValue } from "framer-motion";
+import { motion, type PanInfo } from "framer-motion";
 
 interface Trader {
   id: number;
@@ -10,6 +10,8 @@ interface Trader {
   img: string | null;
   initials: string | null;
 }
+
+          // Traders Data
 
 const TRADERS: Trader[] = [
   {
@@ -85,7 +87,7 @@ const TRADERS: Trader[] = [
 ];
 
 export default function WhyChoose() {
-  const [activeIndex, setActiveIndex] = useState(2); // Start with Mahmood Darr as center peak
+  const [activeIndex, setActiveIndex] = useState(2);
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -107,7 +109,9 @@ export default function WhyChoose() {
     setActiveIndex((prev) => (prev - 1 + total) % total);
   }, [total]);
 
+
   // Keyboard navigation support
+
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "ArrowLeft") handlePrev();
@@ -117,8 +121,13 @@ export default function WhyChoose() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [handleNext, handlePrev]);
 
+
   // Drag End handler for touch / mouse swipe support
-  const handleDragEnd = (event: any, info: any) => {
+
+  const handleDragEnd = (
+    _event: MouseEvent | TouchEvent | PointerEvent,
+    info: PanInfo,
+  ) => {
     const swipeThreshold = 50;
     if (info.offset.x < -swipeThreshold) {
       handleNext();
@@ -138,7 +147,7 @@ export default function WhyChoose() {
     const absDiff = Math.abs(diff);
 
     // Horizontal spacing between cards with distinct gaps matching reference
-    let xOffset = diff * 285; 
+    const xOffset = diff * 285;
 
     // Vertical offsets creating a distinct wave drop for side cards relative to center
     let yOffset = 0;
@@ -150,6 +159,7 @@ export default function WhyChoose() {
     else yOffset = 95;
 
     // Scale and opacity effects
+    
     const scale = 1;
     const opacity = absDiff > 2 ? 0 : 1;
     const zIndex = 50 - absDiff * 10;
@@ -167,7 +177,10 @@ export default function WhyChoose() {
   return (
     <section className="relative px-4 sm:px-8 xl:px-16 w-full bg-[#F2F6FB] font-[var(--font-montserrat)] pt-6 pb-12 overflow-hidden select-none z-0">
       <div className="text-center max-w-[1400px] mx-auto">
-        {/* Header Section (Animates heading and subcontent from the Left) */}
+
+
+        {/* -----------------------Header Section---------------------- */}
+
         <motion.div
           initial={{ opacity: 0, x: -70 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -186,7 +199,9 @@ export default function WhyChoose() {
           </p>
         </motion.div>
 
-        {/* Carousel Container */}
+
+        {/* ------------------Carousel Container------------------------- */}
+
         <div className="relative h-[460px] md:h-[500px] w-full flex items-center justify-center overflow-visible pt-4">
           <motion.div
             className="relative w-full h-full flex items-center justify-center"
@@ -247,7 +262,10 @@ export default function WhyChoose() {
                         {trader.initials}
                       </div>
                     )}
-                    {/* Bottom Gradient & Name */}
+
+
+                    {/* ------------------Bottom Gradient & Name----------------- */}
+
                     <div className="w-full absolute bottom-0 left-0 rounded-b-2xl py-5 px-3 bg-gradient-to-t from-[#0A4B75] via-[#0A4B75D0] to-transparent z-30 text-white text-center pointer-events-none">
                       <p className="text-sm md:text-base font-semibold tracking-wide capitalize drop-shadow">
                         {trader.name}
@@ -260,7 +278,9 @@ export default function WhyChoose() {
           </motion.div>
         </div>
 
-        {/* Glassmorphism Controls */}
+
+        {/* ------------------Glassmorphism Controls------------------------ */}
+
         <div className="flex justify-center items-center gap-4 mt-6 z-40 relative">
           <button
             onClick={handlePrev}
@@ -302,7 +322,9 @@ export default function WhyChoose() {
           </button>
         </div>
 
-        {/* CTA Button */}
+
+        {/* -----------------CTA Button---------------- */}
+
         <div className="flex justify-center mt-6">
           <a
             target="_blank"

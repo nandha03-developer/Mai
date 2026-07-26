@@ -2,6 +2,9 @@
 import React from "react";
 import { motion } from "framer-motion";
 
+
+          //------------Difference Data---------------
+          
 const DIFFERENCE_FEATURES = [
   {
     num: "01",
@@ -45,7 +48,10 @@ export default function Difference() {
   return (
     <section className="relative px-6 sm:px-10 xl:px-24 w-full bg-white font-[var(--font-montserrat)]">
       <div className="w-full flex flex-col items-center py-12 overflow-hidden max-w-[1400px] mx-auto">
-        {/* Header Section (Animates heading and subcontent from the Left) */}
+        
+        
+        {/* -----------------------Header Section---------------------- */}
+
         <motion.div
           initial={{ opacity: 0, x: -70 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -66,7 +72,9 @@ export default function Difference() {
           </div>
         </motion.div>
 
-        {/* 2x2 Difference Features Grid with Side Animations */}
+
+        {/* -------------2x2 Difference Features Grid with Side Animations-------------- */}
+
         <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-8 mt-4">
           <div className="grid grid-cols-1 md:grid-cols-2">
             {DIFFERENCE_FEATURES.map((item, i) => (

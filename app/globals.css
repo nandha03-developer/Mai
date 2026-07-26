@@ -3,9 +3,9 @@
 @theme inline {
   --font-unbounded: var(--font-unbounded), sans-serif;
   --font-sans: var(--font-inter), sans-serif;
-  --color-mai-blue: #1F5CAC;
-  --color-mai-navy: #0B192C;
-  --color-mai-yellow: #FFB703;
+  --color-mai-blue: #1f5cac;
+  --color-mai-navy: #0b192c;
+  --color-mai-yellow: #ffb703;
 }
 
 html {
@@ -27,8 +27,8 @@ html {
 }
 
 /* Typing cursor blink */
-@keyframes blink {
 
+@keyframes blink {
   0%,
   100% {
     opacity: 1;
@@ -45,7 +45,9 @@ html {
 
 /* Smooth hover lift */
 .hover-lift {
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .hover-lift:hover {

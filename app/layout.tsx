@@ -15,18 +15,18 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Find Trusted Stones & Mason in UK | My Project AI",
-  description: "Find Local Trusted Tradespeople in Minutes. Transparent Bidding System.",
+  description:
+    "Find Local Trusted Tradespeople in Minutes. Transparent Bidding System.",
   icons: {
-    icon: [
-      { url: "/favicon-32x32.png", type: "image/png" },
-    ],
+    icon: [{ url: "/favicon-32x32.png", type: "image/png" }],
     shortcut: ["/favicon-32x32.png"],
     apple: ["/apple-touch-icon.png"],
   },
   manifest: "/site.webmanifest",
   openGraph: {
     title: "MAI - Find Trusted Stones & Mason in UK | My Project AI",
-    description: "Find Local Trusted Tradespeople in Minutes. Transparent Bidding System.",
+    description:
+      "Find Local Trusted Tradespeople in Minutes. Transparent Bidding System.",
     url: "https://myproject.ai",
     siteName: "My Project AI",
     images: [
@@ -43,7 +43,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "MAI - Find Trusted Stones & Mason in UK | My Project AI",
-    description: "Find Local Trusted Tradespeople in Minutes. Transparent Bidding System.",
+    description:
+      "Find Local Trusted Tradespeople in Minutes. Transparent Bidding System.",
     images: ["/logo.webp"],
   },
 };
@@ -54,8 +55,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${unbounded.variable} ${inter.variable} antialiased bg-[#0a1628]`}>
-      <body className="font-sans text-slate-900 overflow-x-hidden overscroll-behavior-y-none">{children}</body>
+    <html
+      lang="en"
+      className={`${unbounded.variable} ${inter.variable} antialiased bg-[#0a1628]`}
+    >
+      <body className="font-sans text-slate-900 overflow-x-hidden overscroll-behavior-y-none">
+        {children}
+      </body>
     </html>
   );
 }

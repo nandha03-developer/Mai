@@ -1,12 +1,14 @@
 "use client";
-import React from "react";
 import Image from "next/image";
 
 export default function ReadyToGetStarted() {
   return (
     <section className="w-full py-12 px-3 sm:px-10 xl:px-24 bg-white font-[var(--font-montserrat)] overflow-hidden">
       <div className="max-w-[1400px] mx-auto w-full h-64 md:h-80 md:rounded-4xl rounded-3xl overflow-hidden relative shadow-lg">
-        {/* Text Content Overlay */}
+       
+       
+        {/* ----------------Text Content Overlay-------------------- */}
+
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-5 text-center w-full md:max-w-2xl px-4 z-10">
           <h3 className="text-white text-2xl md:text-4xl font-bold">
             Ready To Get Started?
@@ -23,7 +25,9 @@ export default function ReadyToGetStarted() {
           </button>
         </div>
 
-        {/* Background Image & Gradient Overlay */}
+
+        {/* ---------------Background Image & Gradient Overlay---------------- */}
+
         <Image
           alt="Banner"
           src="https://d2iyhd3v3rvz2k.cloudfront.net/commonFiles/1775571051447-construction-site-with-cranes-european-business-quarter-daylight-wide-angle-nikon-z9-30mm-lens_1.png"

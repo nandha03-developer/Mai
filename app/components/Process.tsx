@@ -1,7 +1,8 @@
 "use client";
-import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
+
+// ---------------------Process Steps Data---------------------
 
 const PROCESS_STEPS = [
   {
@@ -35,7 +36,10 @@ export default function Process() {
     <section className="relative px-3 sm:px-10 xl:px-24 w-full bg-white font-[var(--font-montserrat)]">
       <div className="w-full py-12 bg-transparent overflow-hidden max-w-[1400px] mx-auto">
         <div className="mx-auto w-full px-4 xl:px-8 text-center flex flex-col items-center">
-          {/* Header Section (Animates from Left) */}
+         
+         
+          {/* ------------Header Section------------- */}
+
           <motion.div
             initial={{ opacity: 0, x: -70 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -54,11 +58,15 @@ export default function Process() {
             </span>
           </motion.div>
 
-          {/* Process Timeline Grid */}
+
+          {/* --------------Process Timeline Grid------------ */}
+
           <div className="relative w-full mt-12">
-            {/* Single Connecting Line for Desktop & Mobile (Animates from Top/Start) */}
-            <div className="absolute inset-0 pointer-events-none">
-              {/* Single Horizontal Line Desktop */}
+          <div className="absolute inset-0 pointer-events-none">
+            
+            
+              {/* -------------Single Horizontal Line Desktop------------- */}
+
               <motion.div
                 initial={{ opacity: 0, scaleX: 0 }}
                 whileInView={{ opacity: 1, scaleX: 1 }}
@@ -67,7 +75,10 @@ export default function Process() {
                 style={{ originX: 0, width: "75%" }}
                 className="absolute top-12 left-[12.5%] h-[1px] bg-gradient-to-r from-[#0C7A56] to-[#CBECE2] hidden md:block z-0 opacity-80"
               />
-              {/* Single Vertical Line Mobile */}
+
+
+              {/* ------------Single Vertical Line Mobile------------ */}
+
               <motion.div
                 initial={{ opacity: 0, scaleY: 0 }}
                 whileInView={{ opacity: 1, scaleY: 1 }}
@@ -78,7 +89,9 @@ export default function Process() {
               />
             </div>
 
-            {/* Steps Grid (Photos and Content animate from the Left) */}
+
+            {/* --------------Steps Grid-------------- */}
+
             <div className="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-4 relative z-10">
               {PROCESS_STEPS.map((item, index) => (
                 <motion.div
@@ -104,7 +117,10 @@ export default function Process() {
                         className="object-cover transition-transform duration-700 group-hover:scale-110"
                       />
                     </div>
-                    {/* Badge step number */}
+
+
+                    {/* ------------Badge step number-------------- */}
+
                     <div className="absolute top-0 -right-1 w-6 h-6 bg-[#0C7A56] text-white rounded-full flex items-center justify-center text-[12px] font-bold shadow-md">
                       {item.step}
                     </div>
@@ -123,7 +139,9 @@ export default function Process() {
             </div>
           </div>
 
-          {/* CTA Button */}
+
+          {/* --------------CTA Button Section------------ */}
+
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

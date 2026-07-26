@@ -29,7 +29,10 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full transition-all duration-300">
-      {/* Top Header Bar */}
+
+
+    {/* -----------------Top Header Bar--------------- */}
+
       <div className="flex items-center justify-between pointer-events-auto px-4 sm:px-10 xl:px-24 h-22" style={{ background: 'linear-gradient(90deg, rgb(10, 22, 40) 0%, rgb(13, 31, 60) 100%)', borderBottom: '1px solid rgba(255, 255, 255, 0.06)' }}>
         <Link href="/" className="flex items-center gap-2.5 flex-shrink-0">
           <Image
@@ -42,7 +45,9 @@ export default function Header() {
           />
         </Link>
 
-        {/* Animated Search Bar — appears when scrolled past hero (desktop) */}
+
+        {/* --------------Animated Search Bar------------------- */}
+
         <AnimatePresence>
           {showSearch && (
             <motion.div
@@ -76,7 +81,9 @@ export default function Header() {
           )}
         </AnimatePresence>
 
-        {/* Right Action Items */}
+
+        {/* -----------------Right Action Items----------------- */}
+
         <div className="hidden lg:flex items-center gap-3 flex-shrink-0">
           <button
             type="button"
@@ -121,7 +128,9 @@ export default function Header() {
               </div>
             </div>
 
-            {/* Dropdown Menu Popup */}
+
+          {/* -----------------Dropdown Menu Popup------------------ */}
+
             <AnimatePresence>
               {signInOpen && (
                 <motion.div
@@ -161,9 +170,10 @@ export default function Header() {
           </div>
         </div>
 
-        {/* Mobile Actions */}
+
+      {/* ------------------Mobile Actions--------------- */}
+
         <div className="flex items-center gap-3 lg:hidden">
-          {/* Search icon — only visible after scrolling past hero */}
           <AnimatePresence>
             {showSearch && (
               <motion.button
@@ -202,7 +212,9 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Sub Navigation Bar */}
+
+    {/* -----------------Sub Navigation Bar-------------------- */}
+
       <div
         className="hidden lg:flex items-center justify-between px-6 sm:px-10 xl:px-24 h-11 backdrop-blur-sm border-b border-white/10"
         style={{
@@ -242,7 +254,9 @@ export default function Header() {
               </svg>
             </span>
 
-            {/* Dropdown Menu Popup */}
+
+          {/* -----------------Dropdown Menu Popup----------------- */}
+
             <AnimatePresence>
               {howItWorksOpen && (
                 <motion.div
@@ -335,11 +349,16 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Mobile Drawer Navigation */}
+
+    {/* ---------------Mobile Drawer Navigation------------------- */}
+
       <AnimatePresence>
         {mobileMenuOpen && (
           <>
-            {/* Backdrop Overlay */}
+
+
+          {/* -------------Backdrop Overlay----------------- */}
+
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -347,7 +366,6 @@ export default function Header() {
               onClick={() => setMobileMenuOpen(false)}
               className="lg:hidden fixed inset-0 bg-black/60 z-[150]"
             />
-            {/* Drawer */}
             <motion.div
               initial={{ x: "100%" }}
               animate={{ x: 0 }}
@@ -356,7 +374,10 @@ export default function Header() {
               className="lg:hidden fixed top-0 right-0 w-[88%] max-w-[360px] h-full bg-white z-[200] shadow-2xl flex flex-col justify-between"
             >
               <div className="flex-1 overflow-y-auto px-5 py-5 flex flex-col">
-                {/* Header with Logo and Close Button */}
+               
+               
+              {/* -------------------Header with Logo and Close Button------------ */}
+
                 <div className="flex items-center justify-between pb-4 border-b border-gray-100/80">
                   <Link href="/" onClick={() => setMobileMenuOpen(false)} className="flex items-center gap-2">
                     <Image
@@ -380,7 +401,9 @@ export default function Header() {
                   </button>
                 </div>
 
-                {/* Sign In / Register Card */}
+
+              {/* -------------------Sign In / Register Card----------------- */}
+
                 <div className="mt-4 mb-2">
                   <div className="w-full flex items-center justify-between p-3.5 rounded-[20px] bg-[#EBF4FC] border border-[#D0E5F7] cursor-pointer hover:bg-[#e2f0fb] transition-colors">
                     <div className="flex items-center gap-3.5">
@@ -402,7 +425,9 @@ export default function Header() {
                   </div>
                 </div>
 
-                {/* Quick Actions Section */}
+
+              {/* -----------------Quick Actions Section--------------- */}
+
                 <div className="pt-5 pb-5 border-b border-gray-100/80">
                   <h3 className="text-[12px] font-bold text-[#94A3B8] uppercase tracking-wider mb-3.5">
                     QUICK ACTIONS
@@ -449,7 +474,9 @@ export default function Header() {
                   </div>
                 </div>
 
-                {/* Navigation Section */}
+
+                {/* ----------------Navigation Section------------------- */}
+
                 <div className="pt-5">
                   <h3 className="text-[12px] font-bold text-[#94A3B8] uppercase tracking-wider mb-2">
                     NAVIGATION
@@ -541,10 +568,12 @@ export default function Header() {
                 </div>
               </div>
 
-              {/* Bottom Help Section */}
+
+              {/* ---------------Bottom Help Section----------------- */}
+
               <div className="p-4 bg-[#F8FAFC] border-t border-gray-100">
                 <p className="text-center text-[13px] font-semibold text-[#8FA0B5] mb-3">
-                  Need help? We're here for you
+                  Need help? We&apos;re here for you
                 </p>
                 <div className="flex gap-2.5">
                   <button suppressHydrationWarning className="flex-1 flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-[12px] bg-white border border-[#E2E8F0] text-[#0F2942] font-bold text-[13px] shadow-sm hover:bg-gray-50 transition-colors">

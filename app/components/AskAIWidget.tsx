@@ -1,6 +1,9 @@
 "use client";
 import React, { useState, useEffect, useRef } from "react";
 
+
+          //------------Widget Data-------------------
+
 const widgetModes = [
   {
     id: "help",
@@ -75,15 +78,6 @@ export default function AskAIWidget() {
   ]);
   const [input, setInput] = useState("");
 
-  // Initialize position to bottom-right on mount
-  useEffect(() => {
-    if (typeof window !== "undefined") {
-      setPosition({
-        x: window.innerWidth - 240,
-        y: window.innerHeight - 100,
-      });
-    }
-  }, []);
 
   // Auto-cycle modes every 3.5s when modal is closed
   useEffect(() => {
@@ -100,8 +94,9 @@ export default function AskAIWidget() {
   const handleMouseDown = (e: React.MouseEvent) => {
     if (isOpen) return;
     setIsDragging(true);
-    const currentX = position?.x ?? (typeof window !== "undefined" ? window.innerWidth - 240 : 0);
-    const currentY = position?.y ?? (typeof window !== "undefined" ? window.innerHeight - 100 : 0);
+    const widgetBounds = e.currentTarget.getBoundingClientRect();
+    const currentX = position?.x ?? widgetBounds.left;
+    const currentY = position?.y ?? widgetBounds.top;
     dragStartRef.current = {
       startX: e.clientX,
       startY: e.clientY,
@@ -114,8 +109,9 @@ export default function AskAIWidget() {
     if (isOpen || !e.touches[0]) return;
     setIsDragging(true);
     const touch = e.touches[0];
-    const currentX = position?.x ?? (typeof window !== "undefined" ? window.innerWidth - 240 : 0);
-    const currentY = position?.y ?? (typeof window !== "undefined" ? window.innerHeight - 100 : 0);
+    const widgetBounds = e.currentTarget.getBoundingClientRect();
+    const currentX = position?.x ?? widgetBounds.left;
+    const currentY = position?.y ?? widgetBounds.top;
     dragStartRef.current = {
       startX: touch.clientX,
       startY: touch.clientY,
@@ -126,7 +122,8 @@ export default function AskAIWidget() {
 
   useEffect(() => {
     const handleMouseMove = (e: MouseEvent) => {
-      if (!isDragging) return;
+      if (!isDragging) 
+      return;
       const dx = e.clientX - dragStartRef.current.startX;
       const dy = e.clientY - dragStartRef.current.startY;
       setPosition({
@@ -184,7 +181,10 @@ export default function AskAIWidget() {
 
   return (
     <div className="font-sans">
-      {/* Draggable Widget Container */}
+
+
+    {/* -------------------Draggable Widget Container------------------ */}
+
       <div
         style={{
           position: "fixed",
@@ -201,30 +201,39 @@ export default function AskAIWidget() {
         onTouchStart={handleTouchStart}
         className="flex items-center gap-2 select-none"
       >
-        {/* Left Side: Circular Button */}
+
+
+      {/* ----------------Left Side: Circular Button---------------- */}
+
         <div className="relative group flex-shrink-0">
           <button
             onClick={() => {
               if (!isDragging) setIsOpen(!isOpen);
             }}
             aria-label={mode.text}
-            className="relative focus:outline-none cursor-pointer"
-          >
-            {/* Outer Star Icon matching current theme color */}
+            className="relative focus:outline-none cursor-pointer">
+
+
+          {/* ---------------Outer Star Icon matching current theme color-------------- */}
+
             <div className={`absolute -top-2.5 -right-2.5 z-20 pointer-events-none ${mode.starColor} transition-colors duration-500 animate-bounce`} style={{ animationDuration: "2.5s" }}>
               <svg className="w-4 h-4 drop-shadow-[0_0_8px_rgba(255,255,255,0.6)]" viewBox="0 0 20 20" fill="currentColor">
                 <path fillRule="evenodd" d="M5 2a1 1 0 011 1v1h1a1 1 0 010 2H6v1a1 1 0 01-2 0V6H3a1 1 0 010-2h1V3a1 1 0 011-1zm0 10a1 1 0 011 1v1h1a1 1 0 110 2H6v1a1 1 0 11-2 0v-1H3a1 1 0 110-2h1v-1a1 1 0 011-1zM12 2a1 1 0 01.967.744L14.146 7.2 17.5 9.134a1 1 0 010 1.732l-3.354 1.935-1.18 4.455a1 1 0 01-1.933 0L9.854 12.8 6.5 10.866a1 1 0 010-1.732l3.354-1.935 1.18-4.455A1 1 0 0112 2z" clipRule="evenodd" />
               </svg>
             </div>
 
-            {/* Main Circle Icon Button */}
+
+          {/* -----------------Main Circle Icon Button--------------- */}
+
             <div
               className={`w-14 h-14 rounded-full flex items-center justify-center text-white relative z-10 overflow-hidden bg-gradient-to-br ${mode.gradient} hover:scale-105 transition-all duration-500 border border-white/30`}
               style={{ boxShadow: mode.shadow }}
             >
               <div className="absolute inset-0 rounded-full pointer-events-none bg-gradient-to-br from-white/35 via-transparent to-black/25" />
               
-              {/* Dynamic Animated Icon */}
+
+            {/* -------------------Dynamic Animated Icon-------------------- */}
+
               <div className="relative z-10 transition-transform duration-300 hover:scale-110">
                 {mode.icon}
               </div>
@@ -232,7 +241,9 @@ export default function AskAIWidget() {
           </button>
         </div>
 
-        {/* Right Side: Tooltip Badge / Pill attached to button */}
+
+      {/* --------------Right Side: Tooltip Badge / Pill attached to button----------------- */}
+
         <div className="flex items-center">
           <div
             onClick={() => {
@@ -240,7 +251,10 @@ export default function AskAIWidget() {
             }}
             className={`cursor-pointer relative px-4 py-2 rounded-full ${mode.badgeBg} text-white text-xs sm:text-sm font-bold shadow-lg transition-all duration-500 transform hover:scale-105 flex items-center gap-1.5 border border-white/20 whitespace-nowrap`}
           >
-            {/* Pointer Arrow on Left side of Pill pointing to circle */}
+
+
+          {/* ------------Pointer Arrow on Left side of Pill pointing to circle------------ */}
+
             <div className={`absolute left-[-4px] top-1/2 -translate-y-1/2 w-2.5 h-2.5 rotate-45 ${mode.arrowBg} transition-colors duration-500`} />
 
             <span className="transition-all duration-300">{mode.text}</span>
@@ -249,7 +263,9 @@ export default function AskAIWidget() {
         </div>
       </div>
 
-      {/* AI Assistant Chat Modal Drawer */}
+
+    {/* ---------------AI Assistant Chat Modal Drawer---------------- */}
+
       {isOpen && (
         <div
           style={{
@@ -262,7 +278,11 @@ export default function AskAIWidget() {
           }}
           className="w-[90vw] sm:w-[380px] bg-[#020D18] border border-white/20 rounded-2xl shadow-[0_10px_40px_rgba(0,0,0,0.85)] overflow-hidden flex flex-col text-white backdrop-blur-xl animate-in fade-in duration-200"
         >
-          {/* Dynamic Header matching current mode */}
+
+
+
+        {/* -----------------Dynamic Header matching current mode--------------- */}
+
           <div className={`bg-gradient-to-r ${mode.gradient} p-4 flex items-center justify-between transition-colors duration-500`}>
             <div className="flex items-center gap-2.5">
               <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center">
@@ -281,7 +301,9 @@ export default function AskAIWidget() {
             </button>
           </div>
 
-          {/* Messages Body */}
+
+        {/* -------------------Messages Body-------------------- */}
+
           <div className="p-4 space-y-3 max-h-[320px] overflow-y-auto bg-[#030B14]/90 text-xs sm:text-sm">
             {messages.map((msg, idx) => (
               <div
@@ -301,7 +323,9 @@ export default function AskAIWidget() {
             ))}
           </div>
 
-          {/* Input Form */}
+
+        {/* ----------------------Input Form---------------------- */}
+
           <form onSubmit={handleSend} className="p-3 bg-[#020D18] border-t border-white/10 flex gap-2">
             <input
               type="text"

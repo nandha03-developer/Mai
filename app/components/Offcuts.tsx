@@ -21,7 +21,10 @@ export default function Offcuts() {
     <section className="relative px-3 sm:px-10 xl:px-24 w-full bg-white font-[var(--font-montserrat)]">
       <section className="w-full py-12 bg-white overflow-hidden max-w-[1400px] mx-auto">
         <div className="mx-auto w-full flex flex-col lg:flex-row gap-12 xl:gap-24 items-center lg:items-start px-0">
-          {/* Left Description & Steps Column (Animates from Left) */}
+         
+         
+          {/* -------------Left Description & Steps Column------------- */}
+
           <motion.div
             initial={{ opacity: 0, x: -90 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -102,7 +105,9 @@ export default function Offcuts() {
             </div>
           </motion.div>
 
-          {/* Right Interactive Form Box Column (Animates from Right) */}
+
+          {/* -------------Right Interactive Form Box Column------------- */}
+
           <motion.div
             initial={{ opacity: 0, x: 90 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -172,7 +177,8 @@ export default function Offcuts() {
                     <span>£25,000 (maximum)</span>
                   </div>
 
-                  {/* Interactive Range Slider with Dynamic Knob */}
+                  {/* ---------------Interactive Range Slider------------------- */}
+
                   <div className="relative w-full h-[8px] bg-gray-200 rounded-full mb-8">
                     <div
                       className="absolute top-0 left-0 h-full rounded-full transition-colors duration-200"
@@ -200,7 +206,9 @@ export default function Offcuts() {
                     />
                   </div>
 
-                  {/* Budget Value Indicator */}
+
+                  {/* --------------Budget Value Indicator---------------- */}
+
                   <div className="flex items-center justify-center gap-0">
                     <span
                       className="text-4xl font-extrabold transition-colors duration-200"

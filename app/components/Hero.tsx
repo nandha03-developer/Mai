@@ -67,7 +67,7 @@ export default function Hero() {
     <section className="relative h-[85vh] w-full text-white font-[var(--font-montserrat)] overflow-hidden">
 
 
-                            {/* --------------Hero Background Video----------------      */}
+                 {/* --------------Hero Background Video----------------      */}
 
       <video
         src="https://d2iyhd3v3rvz2k.cloudfront.net/commonFiles/1766055134591-MAI_Landing_Page_Video_(Hero_Section).mp4"

@@ -21,17 +21,17 @@ export default function Home() {
       <Header />
       <Hero />
       <div className="bg-[#020D18]">
-        <Services />
-        <Toolkit />
-        <Process />
-        <Projects />
-        <Offcuts />
-        <WhyChoose />
-        <Difference />
-        <Blogs />
-        <Testimonials />
-        <ReadyToGetStarted />
-        <Footer />
+      <Services />
+      <Toolkit />
+      <Process />
+      <Projects />
+      <Offcuts />
+      <WhyChoose />
+      <Difference />
+      <Blogs />
+      <Testimonials />
+      <ReadyToGetStarted />
+      <Footer />
       </div>
       <AskAIWidget />
     </main>

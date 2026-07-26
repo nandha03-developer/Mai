@@ -1,5 +1,8 @@
 "use client";
+
 import { motion } from "framer-motion";
+
+      //----------Feature Data------------------
 
 const features = [
   { num: "01", title: "AI-Matched Traders", desc: "Stop sifting through hundreds of irrelevant profiles. MAI's intelligent matching engine finds tradespeople whose skills, availability, and location align with your project." },

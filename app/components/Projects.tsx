@@ -1,7 +1,9 @@
 "use client";
-import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
+
+
+// ---------------------Projects Data---------------------
 
 const PROJECTS_DATA = [
   {
@@ -47,7 +49,10 @@ export default function Projects() {
     <section className="relative px-3 sm:px-10 xl:px-24 w-full bg-[#F2F6FB] font-[var(--font-montserrat)]">
       <div className="w-full py-12 bg-transparent overflow-hidden">
         <div className="mx-auto w-full flex flex-col px-0">
-          {/* Header Section (Animates heading and subcontent from the Left) */}
+
+
+          {/* ---------------Header Section--------------- */}
+
           <motion.div
             initial={{ opacity: 0, x: -70 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -78,7 +83,9 @@ export default function Projects() {
             </div>
           </motion.div>
 
-          {/* Cards Grid (Each card animates coming up from the bottom) */}
+
+          {/* ---------------------Cards Grid-------------------- */}
+
           <div className="grid grid-flow-col md:grid-flow-row auto-cols-[100%] sm:auto-cols-[45vw] md:auto-cols-auto md:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6 xl:gap-8 overflow-x-auto overflow-y-hidden md:overflow-visible snap-x md:snap-none snap-mandatory snap-always pt-2 pb-4 md:pb-0 px-0 md:px-0 scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
             {PROJECTS_DATA.map((project, index) => (
               <motion.div
@@ -153,6 +160,9 @@ export default function Projects() {
               </motion.div>
             ))}
           </div>
+
+
+                  {/* ------------Button---------------- */}
 
           <div className="flex md:hidden justify-center items-center gap-2 mt-5">
             <button

@@ -2,6 +2,9 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 
+
+                    // Testimonials Data 
+
 const TESTIMONIALS_DATA = [
   {
     name: "Athikur Rahman",
@@ -67,7 +70,10 @@ export default function Testimonials() {
 
         <div className="relative z-10 mx-auto px-4 sm:px-10 xl:px-[117px] max-w-[1400px]">
           <div className="flex flex-col lg:flex-row gap-12 xl:gap-20 items-start">
-            {/* Left Header Info Column (Animates from Left) */}
+
+
+        {/* ---------------------Left Header Info Column------------------- */}
+
             <motion.div
               initial={{ opacity: 0, x: -80 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -89,7 +95,9 @@ export default function Testimonials() {
               </span>
             </motion.div>
 
-            {/* Right Review Cards Grid (Alternating Left & Right Animations) */}
+
+           {/* ----------------Right Review Cards Grid---------------- */}
+
             <div className="w-full lg:w-8/12">
               <div className="flex sm:grid sm:grid-cols-2 gap-6 overflow-x-auto overflow-y-hidden sm:overflow-visible pb-4 pt-4 px-4 -mx-4 sm:pb-0 sm:pt-0 sm:px-0 sm:mx-0 snap-x snap-mandatory sm:snap-none hide-scrollbar">
                 {TESTIMONIALS_DATA.map((item) => (
@@ -125,7 +133,9 @@ export default function Testimonials() {
                 ))}
               </div>
 
-              {/* Mobile Indicator Dots */}
+
+              {/* ------------Mobile Indicator Dots-------------- */}
+            
               <div className="flex sm:hidden justify-center items-center gap-2 mt-5">
                 {TESTIMONIALS_DATA.map((_, i) => (
                   <button

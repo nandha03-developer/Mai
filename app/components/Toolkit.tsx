@@ -6,7 +6,6 @@ import { motion, useAnimate } from "framer-motion";
 
 const CURSOR_EASE = [0.25, 0.46, 0.45, 0.94] as const;
 
-// Bar data for chart animation
 const BAR_GROUPS = [
   [
     { color: "#003F6B", h: 21 },
@@ -69,7 +68,6 @@ export default function Toolkit() {
   const card3ContainerRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLDivElement>(null);
 
-  // Sequence: glide → press → release when card3 hovered
   useEffect(() => {
     if (card3Hovered) {
       let targetX = 232;
@@ -116,7 +114,10 @@ export default function Toolkit() {
     >
       <section className="w-full py-12">
         <div className="mx-auto">
-          {/* Section Header (Animates heading and subcontent from the Left) */}
+
+
+    {/* ---------Section Header (Animates heading and subcontent from the Left)------------- */}
+          
           <motion.div
             initial={{ opacity: 0, x: -70 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -141,7 +142,9 @@ export default function Toolkit() {
           {/* Cards Grid */}
           <div className="grid grid-flow-col auto-cols-[100%] md:auto-cols-[55vw] lg:auto-cols-[420px] xl:auto-cols-[400px] 2xl:grid-flow-row 2xl:grid-cols-3 gap-5 md:gap-6 overflow-x-auto overflow-y-hidden 2xl:overflow-visible snap-x 2xl:snap-none snap-mandatory snap-always hide-scrollbar">
 
-            {/* ── Card 1: Dashboard ── */}
+
+          {/* -----------------------Card 1: Dashboard--------------------- */}
+
             <div
               className="snap-center snap-always bg-white rounded-[2rem] p-6 lg:p-8 shadow-[0_4px_30px_rgba(0,0,0,0.03)] border border-gray-100 flex flex-col items-center cursor-pointer"
               onMouseEnter={() => setCard1Hovered(true)}
@@ -172,7 +175,10 @@ export default function Toolkit() {
                       </div>
                     ))}
                   </div>
-                  {/* Animated Bar Chart */}
+
+
+                  {/* ------------------Animated Bar Chart---------------------- */}
+
                   <div className="flex-1 flex items-end justify-center gap-3 md:gap-4 border-l border-b border-gray-100 relative mb-1 px-4">
                     <div className="absolute -left-2.5 top-0 text-[7px] text-gray-400 h-full flex flex-col justify-between pb-1 text-right">
                       {["50", "40", "30", "20", "10", "0"].map(n => <span key={n}>{n}</span>)}
@@ -208,7 +214,9 @@ export default function Toolkit() {
               </div>
             </div>
 
-            {/* ── Card 2: Search With Postcode (Map zooms on hover) ── */}
+
+        {/* ------------------Card 2:Map zooms on hover--------------------- */}
+
             <Link
               className="snap-center snap-always bg-white rounded-[2rem] p-6 lg:p-8 shadow-[0_4px_30px_rgba(0,0,0,0.03)] border border-gray-100 flex flex-col"
               href="/projects?userId="
@@ -222,7 +230,6 @@ export default function Toolkit() {
                 Find tradespeople near you, just enter your county and browse verified, rated tradespeople in your area.
               </span>
               <div className="flex-1 mt-auto overflow-hidden flex select-none h-56">
-                {/* User list — animation order: 3rd → 4th → 2nd → 1st */}
                 <div className="hidden md:flex w-[45%] flex-col justify-center gap-2.5 p-3 z-10 bg-white relative overflow-hidden">
                   {[
                     ["Devon Lane", "1775566344052-User1.png"],
@@ -230,9 +237,7 @@ export default function Toolkit() {
                     ["Robert Fox", "1775566390752-User3.png"],
                     ["Wade Warren", "1775566409028-User4.png"],
                   ].map(([name, file], i) => {
-                    // direction: 1st ↓, 2nd ↑, 3rd ↑, 4th ↓
                     const direction = i === 0 ? 1 : i === 1 ? -1 : i === 2 ? -1 : 1;
-                    // animation trigger order: 3(i=2) first, 4(i=3) second, 2(i=1) third, 1(i=0) last
                     const delayOrder = [3, 2, 0, 1]; // index → delay priority
                     const delay = delayOrder[i] * 0.09;
                     return (
@@ -250,7 +255,10 @@ export default function Toolkit() {
                     );
                   })}
                 </div>
-                {/* Map zoom */}
+
+
+               {/* --------------------Map zoom-------------------------- */}
+
                 <div className="relative w-[55%] flex-1 flex items-center justify-center overflow-hidden">
                   <div className="w-full h-52 relative bg-[#EAF5F0] rounded-2xl overflow-hidden">
                     <motion.div className="absolute inset-0" animate={{ scale: card2Hovered ? 1.4 : 1 }} transition={{ duration: 0.7, ease: CURSOR_EASE }}><Image alt="Map" fill loading="lazy" className="object-cover" src="https://d2iyhd3v3rvz2k.cloudfront.net/commonFiles/1775828227781-image.png" /></motion.div>
@@ -267,7 +275,9 @@ export default function Toolkit() {
               </div>
             </Link>
 
-            {/* ── Card 3: Write With AI (Cursor glides to button, button presses) ── */}
+
+          {/* --------------Card 3:Cursor glides to button, button Press-------------- */}
+
             <Link
               className="snap-center snap-always bg-white rounded-[2rem] p-6 lg:p-8 shadow-[0_4px_30px_rgba(0,0,0,0.03)] border border-gray-100 flex flex-col"
               href="/projects?userId=null"
@@ -288,7 +298,6 @@ export default function Toolkit() {
                   This project involves renovating an existing kitchen to enhance functionality, layout efficiency, and overall aesthetics. The space measures roughly 12x15 feet...
                 </div>
                 <div className="flex justify-end items-center mt-2">
-                  {/* Write button: click snap animation after cursor arrives */}
                   <motion.div
                     ref={buttonRef}
                     className="bg-[#EBF7FF] border border-[#CAE6FA] text-[#0077C8] px-4 py-1.5 rounded-full text-[10px] font-bold flex items-center gap-1.5 shadow-[0_4px_15px_rgba(0,119,200,0.12)]"
@@ -319,8 +328,10 @@ export default function Toolkit() {
                   </motion.div>
                 </div>
 
-                {/* Cursor: controlled imperatively via useAnimate */}
-                <div
+
+                {/* ----------------Cursor: controlled imperatively via useAnimate----------------- */}
+               
+               <div
                   ref={cursorScope}
                   className="absolute w-8 h-8 z-20 pointer-events-none"
                   style={{ left: 16, bottom: 16 }}
@@ -332,7 +343,8 @@ export default function Toolkit() {
 
           </div>
 
-          {/* Mobile Dots pagination */}
+          {/* -----------------Mobile Dots pagination-------------------- */}
+
           <div className="flex md:hidden justify-center items-center gap-2 mt-5">
             <button aria-label="Go to item 1" className="h-2 rounded-full transition-all duration-300 w-6 bg-[#1F5CAC]" suppressHydrationWarning></button>
             <button aria-label="Go to item 2" className="h-2 rounded-full transition-all duration-300 w-2 bg-gray-300 hover:bg-gray-400" suppressHydrationWarning></button>
